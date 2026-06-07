@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d2e212d6e0a2f946ae1cc3c8fa3442e, type: 3}
+  m_Name: Wall_L_Normal
+  m_EditorClassIdentifier: 
+  wallType: 0
+  dimensions: {x: 0, y: 0, z: 0}
+  wallPrefab: {fileID: 919132149155446097, guid: 35160e4153476424092d80ce4fb74b90, type: 3}
+  validMaterials:
+  - {fileID: 2100000, guid: acb353dd8fd4a5542ba2df8cf2274539, type: 2}
+  - {fileID: 2100000, guid: 2ecda54d986f3f946993028abaae822b, type: 2}
+  - {fileID: 2100000, guid: 616cc11902e9aeb47835e40d30d354d7, type: 2}
+  - {fileID: 2100000, guid: f38a817003124e04eb70604cd2ef72a2, type: 2}

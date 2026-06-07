@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a52858e68d0fc304fa13aeec75276a8c, type: 3}
+  m_Name: testGrammar
+  m_EditorClassIdentifier: 
+  usedWallData:
+  - name: A
+    value: {fileID: 11400000, guid: 1a851af7d2e30304d95d9f10c5f388ff, type: 2}
+  - name: B
+    value: {fileID: 11400000, guid: 619ca7ebe9be8cf449b349171eb90ab1, type: 2}
+  - name: C
+    value: {fileID: 11400000, guid: 991675c780de66d408dc2c84f7560d32, type: 2}
+  - name: D
+    value: {fileID: 11400000, guid: e7d626e90ae128145b167ba76485294e, type: 2}
+  verticalRule:
+    verticalRule:
+    - frontRule:
+        horizontalRule: BAAAACAAAAB
+      leftRule:
+        horizontalRule: DCD
+    - frontRule:
+        horizontalRule: BAB
+      leftRule:
+        horizontalRule: DCD

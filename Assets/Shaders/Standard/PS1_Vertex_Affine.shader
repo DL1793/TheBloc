@@ -1,4 +1,4 @@
-Shader "Retro/PS1_Vertex_Affine_Lit_Final"
+Shader "Retro/PS1_Vertex_Affine"
 {
     Properties
     {
